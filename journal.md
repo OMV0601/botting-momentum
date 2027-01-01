@@ -917,3 +917,8 @@ Append-only log of every run. Written by run_daily.py.
 2026-12-31T21:02:47+00:00  INFO  session P&L: +0.00 ($4,572.53 at the open -> $4,572.53 at the close, 391 minute marks)
 2026-12-31T21:02:47+00:00  INFO  close-of-day: equity=$4,572.53 positions=$0.00 across 0 names (traded today: False)
 2026-12-31T21:02:47+00:00  WARN  close-of-day email did not send; leaving the day open so the later fire retries
+2027-01-01T20:45:39+00:00  INFO  === momentum close-of-day summary 2027-01-01 ===
+2027-01-01T20:45:39+00:00  INFO  summarising Alpaca LIVE account 351932452
+2027-01-01T20:45:39+00:00  INFO  session P&L: +0.00 ($4,572.53 at the open -> $4,572.53 at the close, 391 minute marks)
+2027-01-01T20:45:39+00:00  INFO  close-of-day: equity=$4,572.53 positions=$0.00 across 0 names (traded today: False)
+2027-01-01T20:45:39+00:00  WARN  close-of-day email did not send; leaving the day open so the later fire retries
